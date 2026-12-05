@@ -1,0 +1,6 @@
+Colocar aquí los dos archivos descargados de BCRPData (series mensuales, desde Ene-2015):
+
+  bcrp_credito_departamentos.csv   -> "Crédito directo del sistema financiero al sector privado por departamentos" (todas las series: MN, ME y total)
+  bcrp_depositos_departamentos.csv -> "Depósitos en el sistema financiero por departamentos" (todas las series: MN, ME y total)
+
+Los nombres deben ser exactamente esos. La carpeta mapas/ la llena el script la primera vez (necesita internet).

@@ -1,0 +1,6 @@
+﻿"Relacion","N","r_Pearson","p_Pearson","rho_Spearman","p_Spearman"
+"log10(Depósitos) vs log10(Crédito) - todas las jurisdicciones",25,0.981,6.73e-18,0.967,3.83e-15
+"log10(Depósitos) vs log10(Crédito) - sin Lima y Callao",23,0.969,3.34e-14,0.972,9.66e-15
+"log10(Depósitos) vs Ratio Crédito/Depósitos",25,-0.559,0.00367,-0.564,0.00333
+"Dolarización depósitos vs Dolarización crédito",25,0.855,5.26e-8,0.813,7.83e-7
+"log10(Crédito) vs Dolarización crédito",25,0.711,6.77e-5,0.759,1.08e-5
