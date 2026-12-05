@@ -2,7 +2,7 @@
 
 Evaluación final, Módulo IV (R Studio). Análisis descriptivo con datos públicos del BCRP.
 
-**Integrantes:** _completar_
+**Integrantes:** _Aranda Hurtado Avid Jose y Rodrigo Quinto Noemi Julia_
 
 ## Problema / oportunidad
 
